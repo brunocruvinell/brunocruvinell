@@ -15,8 +15,9 @@
 <div align="center">
   <p align="center">
     <strong>Bruno Cruvinel Barros da Silva | Estudante de Engenharia de Software na UnB</strong><br>
-    Focado em <strong>dados e automação</strong>: tratamento de bases, automação de relatórios via API e dashboards em Power BI.
-    Experiência com arquitetura MVC, Python e modelagem de bancos de dados relacionais.
+    Estagiário na <strong>Saga</strong>, no time de CRM: trato bases de clientes com SQL e automatizo relatórios
+    (API do WhatsApp Business com Python, visualização no Power BI).<br>
+    Quero seguir carreira em <strong>dados</strong>: SQL, Python e análise.
   </p>
 </div>
 
@@ -44,32 +45,35 @@
 
 <br>
 
-<!-- Missões Atuais: painel de monitoramento -->
+<!-- Estudos atuais -->
 <h2 align="center"> 🛰️ MISSION.CONTROL // ACTIVE_PROCESSES </h2>
 
 ```diff
 @@ bruno@unb:~$ ./mission_control --status @@
 
-+ [RUNNING]  ████████░░  80%   Modelagem de dados & SQL avançado
-+ [RUNNING]  ███████░░░  70%   Automação de relatórios via API (Python)
-+ [RUNNING]  ███████░░░  70%   Dashboards com Power BI
-+ [STABLE ]  █████████░  90%   Arquitetura MVC em projetos complexos
-+ [LOADING]  ██████░░░░  60%   HTML, CSS & JavaScript
++ [RUNNING]  SQL: JOINs, relacionamento entre tabelas e modelagem
++ [RUNNING]  Python para dados: Pandas e automação de relatórios via API
++ [RUNNING]  Dashboards com Power BI
++ [RUNNING]  Back-end: APIs REST e bancos relacionais
 
-@@ next_deploy → Pipeline ETL ➜ SQL ➜ Dashboard @@
+@@ next_deploy → projeto de dados ponta a ponta: Pandas ➜ SQL ➜ Power BI @@
 ```
 
 <br>
 
-<!-- Projetos em Cards -->
+<!-- Projetos -->
 <h2 align="center"> 🗃️ SYSTEM.ARCHIVES // HIGHLIGHTED PROJECTS </h2>
+
 <div align="center">
-  <a href="https://github.com/brunocruvinell/barbearia_desk_app">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=brunocruvinell&repo=barbearia_desk_app&theme=tokyonight&bg_color=0D1117&border_color=00ffcc&title_color=00ffcc" alt="barbearia_desk_app" />
-  </a>
-  <a href="https://github.com/brunocruvinell/automacao_cadastro_produtos">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=brunocruvinell&repo=automacao_cadastro_produtos&theme=tokyonight&bg_color=0D1117&border_color=00ffcc&title_color=00ffcc" alt="automacao_cadastro_produtos" />
-  </a>
+
+| Projeto | O que é | Tecnologias |
+| :-- | :-- | :-- |
+| [**Vittae Barbearia**](https://vittae-barbearia.onrender.com) | Site em produção para uma barbearia de verdade, com painel administrativo | Web, hospedado no Render |
+| [**MotivaFit**](https://github.com/FGA0138-MDS-Ajax/2026.2-T03-Perlman) | App web de treinos com gamificação, feito em equipe na disciplina de MDS | Java, Spring Boot, PostgreSQL, React, Docker |
+| [**barbearia_desk_app**](https://github.com/brunocruvinell/barbearia_desk_app) | Sistema desktop de agendamentos para barbearia | Python, Tkinter, SQLite, MVC |
+| [**barbearia_mvc**](https://github.com/brunocruvinell/barbearia_mvc) | Painel web com CRUD do catálogo de serviços | Python, Bottle, Bootstrap, MVC |
+| [**laboratorio-de-codigo**](https://github.com/brunocruvinell/laboratorio-de-codigo) | Meu diário de estudos: HTML, Pandas e SQL | HTML, Python, Pandas, MySQL |
+
 </div>
 
 <br>
